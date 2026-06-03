@@ -66,7 +66,7 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yohannes-belete-3357ba3a8" target="_blank">
+  <a href="https://www.linkedin.com/in/john-belete-783515412" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="50" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;
