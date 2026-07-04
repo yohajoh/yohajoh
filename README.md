@@ -78,7 +78,7 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" width="45" alt="Codeforces"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://yohajoh.netlify.app" target="_blank">
+  <a href="https://yohajoh.tech/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-%230077B5.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
