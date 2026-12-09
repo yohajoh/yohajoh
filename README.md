@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Yohannes+Belete!;🚀+Full+Stack+Engineer+%26+Problem+Solver;💻+Building+Scalable+Web+and+Mobile+Apps;🌍+From+Ethiopia" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Yohannes+Belete!;🚀+Full+Stack+Engineer+%26+Problem+Solver;💻+Building+Scalable+Web+and+Mobile+Apps;🌍+From+Ethiopia" alt="Typing SVG" />
 </h1>
 
 ---
@@ -56,7 +56,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="Yohannes Belete GitHub Analytics" width="100%" />
+  <img src="./github-metrics.svg" alt="Yohannes Belete GitHub Analytics" width="760" />
 </p>
 
 ---
