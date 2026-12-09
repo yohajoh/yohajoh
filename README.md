@@ -56,9 +56,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./github-metrics.svg?v=2" height="190" alt="GitHub Metrics" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yohajoh&theme=tokyonight&hide_border=true" height="190" alt="GitHub Streak" />
+  <img src="./github-metrics.svg?v=3" alt="GitHub Metrics" />
 </p>
 
 ---
