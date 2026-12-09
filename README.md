@@ -55,10 +55,11 @@
 
 ## 📊 GitHub Analytics
 
-<div align="center" style="display: flex; justify-content: center; align-items: center; width: 100%; gap: 10px;">
-  <img src="./github-metrics.svg" alt="GitHub Analytics" style="height: 180px; flex: 1; min-width: 0; object-fit: contain;" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yohajoh&theme=tokyonight&hide_border=true" alt="GitHub Streak" style="height: 180px; flex: 2; min-width: 0; object-fit: contain;" />
-</div>
+<p align="center">
+  <img src="./github-metrics.svg?v=2" height="190" alt="GitHub Metrics" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yohajoh&theme=tokyonight&hide_border=true" height="190" alt="GitHub Streak" />
+</p>
 
 ---
 
