@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Yohannes+Belete!;🚀+Full+Stack+Engineer+%26+Problem+Solver;💻+Building+Scalable+Web+and+Mobile+Apps;🌍+From+Ethiopia" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Yohannes+Belete!;🚀+Full+Stack+Engineer+%26+AI+Automation;💻+Building+Scalable+Web+%26+Agent+Systems;🌍+From+Ethiopia" alt="Typing SVG" />
 </h1>
 
 ---
@@ -10,11 +10,11 @@
 
 ## 💫 About Me
 
-👨‍💻 **Full Stack Engineer** & **CSE student** at **Adama Science and Technology University (ASTU)**.  
-💡 Passionate about building modern, efficient, and scalable software for real-world problems.  
-⚙️ specialize in **Node.js** and **Express** for RESTful APIs, and React/Next.js for high-performance frontends.  
-🌱 Exploring **React Query**, **TypeScript**, and **AI integrations**, and competitive programming on LeetCode.  
-🚀 Focused on crafting **production-grade apps** with **clean code**, and high scalability.  
+👨‍💻 **Full-Stack Software Engineer & AI Automation Specialist** and **CSE student** at **Adama Science and Technology University (ASTU)**.  
+💡 Passionate about building modern, efficient, and scalable web architectures and autonomous workflows for real-world problems.  
+⚙️ Specialize in **Node.js**, **Express**, **Hono.js**, and **FastAPI** for backend APIs, and **React** / **Next.js** for high-performance frontends.  
+🤖 Building intelligent, self-healing automation systems with **n8n**, **LLMs / AI Agents**, **PostgreSQL**, **MongoDB**, **Prisma**, and **Docker**.  
+🌱 Exploring **AI integrations**, **TypeScript**, and competitive programming on LeetCode.  
 ✨ Enjoy **mentoring peers**, **contributing to open-source**, and using technology for community impact.  
 
 ---
@@ -23,32 +23,32 @@
 
 ### 💬 Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,html,css" />
 </p>
 
 ### ⚙️ Frameworks & Libraries
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tanstack,tailwind,sass" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tanstack,tailwind,sass,threejs,prisma" />
 </p>
 
 ### 🗄️ Databases
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
 </p>
 
-### 🧰 Tools & Version Control
+### 🧰 DevOps, AI & Automation Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,githubactions,postman,graphql,vscode,linux" />
 </p>
 
 ---
 
 ## 🎯 Current Focus
 
-- 🚀 Building **end-to-end full-stack apps** with **Next.js**, **React Query**, and **Node.js/Express**  
-- 🤖 Exploring **AI integrations** and **API performance optimization**  
+- 🚀 Building **end-to-end full-stack apps** with **Next.js**, **TypeScript**, **PostgreSQL / Prisma**, and **Node.js / Express / Hono.js**  
+- 🤖 Engineering **autonomous AI agents** and **n8n workflow orchestrations**  
 - 🧩 Strengthening **DSA**, **system design**, and **architecture**  
-- ☁️ Learning **testing**, **CI/CD**, and **cloud deployment**  
+- ☁️ Scaling **Dockerized deployments**, **CI/CD**, and **cloud infrastructure**  
 - 💬 Contributing to **open-source** and collaborating globally  
 
 ---
@@ -76,7 +76,7 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" width="45" alt="Codeforces"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://yohajoh.tech/" target="_blank">
+  <a href="https://www.yohajoh.tech/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-%230077B5.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
