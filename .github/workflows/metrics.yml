@@ -81,8 +81,14 @@ jobs:
             if ! git diff --quiet || ! git diff --staged --quiet; then
               git commit -m "chore: auto-update github stats svg"
             fi
-            git pull --rebase origin main
-            git push
+            git fetch origin main
+            git rebase --abort 2>/dev/null || true
+            git reset --soft origin/main
+            git add github-metrics.svg
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: auto-update github stats svg"
+            fi
+            git push origin HEAD:main --force-with-lease
           else
             echo "github-metrics.svg not found in workspace root"
             ls -la
