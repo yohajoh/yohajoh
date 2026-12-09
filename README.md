@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Yohannes+Belete!;🚀+Full+Stack+Engineer+%26+AI+Automation;💻+Building+Scalable+Web+%26+Agent+Systems;🌍+From+Ethiopia" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Yohannes+Belete!;🚀+Full+Stack+Engineer+%26+AI+Automation;💻+Building+Scalable+Web+%26+Agent+Systems;🌍+From+Ethiopia" alt="Typing SVG" />
 </h1>
 
 ---
@@ -28,7 +28,7 @@
 
 ### ⚙️ Frameworks & Libraries
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tanstack,tailwind,sass,threejs,prisma" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tailwind,sass,threejs,prisma" />
 </p>
 
 ### 🗄️ Databases
@@ -56,7 +56,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="Yohannes Belete GitHub Analytics" width="760" />
+  <img src="./github-metrics.svg" alt="Yohannes Belete GitHub Analytics" width="720" />
 </p>
 
 ---
