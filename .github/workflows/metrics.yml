@@ -30,7 +30,7 @@ jobs:
           plugin_lines: yes
           filename: github-metrics.svg
 
-      - name: Fix Spacing & Unoverlap Contributions Calendar
+      - name: Fix Spacing, Font Size & Unoverlap Contributions Calendar
         run: |
           python3 - <<'EOF'
           import re
@@ -39,12 +39,22 @@ jobs:
           path = Path("github-metrics.svg")
           svg = path.read_text(encoding="utf-8")
 
+          # Slightly reduce inline font sizes inside SVG
+          def scale_font(match):
+              prefix, val, unit, suffix = match.group(1), float(match.group(2)), match.group(3), match.group(4)
+              return f"{prefix}{max(8.0, val * 0.92):g}{unit}{suffix}"
+
+          svg = re.sub(r'(font-size\s*:\s*)([0-9.]+)(px|pt|em|rem)?([;"])', scale_font, svg)
+          svg = re.sub(r'(\bfont-size=")([0-9.]+)(px|pt)?(")', scale_font, svg)
+
+          # Push down "15 Languages" section for clean spacing
           svg = re.sub(
               r'(<g[^>]*id="languages"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
               lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 14:g}{m.group(4)}",
               svg,
           )
 
+          # Push down "Contributions calendar" section and shift its 3D grid down
           svg = re.sub(
               r'(<g[^>]*id="isocalendar"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
               lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 22:g}{m.group(4)}",
