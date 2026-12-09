@@ -30,6 +30,52 @@ jobs:
           plugin_lines: yes
           filename: github-metrics.svg
 
+      - name: Fix Spacing & Unoverlap Contributions Calendar
+        run: |
+          python3 - <<'EOF'
+          import re
+          from pathlib import Path
+
+          path = Path("github-metrics.svg")
+          svg = path.read_text(encoding="utf-8")
+
+          # 1. Push down the "15 Languages" section slightly for cleaner breathing room
+          svg = re.sub(
+              r'(<g[^>]*id="languages"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
+              lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 14:g}{m.group(4)}",
+              svg,
+          )
+
+          # 2. Push down the "Contributions calendar" section and shift its 3D grid down
+          svg = re.sub(
+              r'(<g[^>]*id="isocalendar"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
+              lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 22:g}{m.group(4)}",
+              svg,
+          )
+
+          # Shift inner calendar grid/3D blocks down slightly so tall green bars clear the title
+          svg = re.sub(
+              r'(<g[^>]*class="[^"]*calendar[^"]*"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
+              lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 16:g}{m.group(4)}",
+              svg,
+          )
+
+          # Increase SVG viewBox height and height attribute if present so nothing clips at the bottom
+          def bump_height(match):
+              prefix, val, suffix = match.group(1), float(match.group(2)), match.group(3)
+              return f"{prefix}{val + 45:g}{suffix}"
+
+          svg = re.sub(r'(<svg[^>]*\bheight=")([0-9.]+)(")', bump_height, svg, count=1)
+          svg = re.sub(
+              r'(<svg[^>]*\bviewBox=")([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)\s+([0-9.\-]+)(")',
+              lambda m: f'{m.group(1)}{m.group(2)} {m.group(3)} {m.group(4)} {float(m.group(5)) + 45:g}{m.group(6)}',
+              svg,
+              count=1,
+          )
+
+          path.write_text(svg, encoding="utf-8")
+          EOF
+
       - name: Commit Updated SVG Automatically
         run: |
           git config user.name "github-actions[bot]"
