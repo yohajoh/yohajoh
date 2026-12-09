@@ -19,7 +19,8 @@ jobs:
           token: ${{ secrets.ACCESS_TOKEN }}
           user: yohajoh
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, repositories
+          config_theme: tokyonight
           config_timezone: Africa/Addis_Ababa
           filename: github-metrics.svg
 
