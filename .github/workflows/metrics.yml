@@ -39,28 +39,24 @@ jobs:
           path = Path("github-metrics.svg")
           svg = path.read_text(encoding="utf-8")
 
-          # 1. Push down the "15 Languages" section slightly for cleaner breathing room
           svg = re.sub(
               r'(<g[^>]*id="languages"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
               lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 14:g}{m.group(4)}",
               svg,
           )
 
-          # 2. Push down the "Contributions calendar" section and shift its 3D grid down
           svg = re.sub(
               r'(<g[^>]*id="isocalendar"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
               lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 22:g}{m.group(4)}",
               svg,
           )
 
-          # Shift inner calendar grid/3D blocks down slightly so tall green bars clear the title
           svg = re.sub(
               r'(<g[^>]*class="[^"]*calendar[^"]*"[^>]*transform="translate\()([^,]+),\s*([^)]+)(\)")',
               lambda m: f"{m.group(1)}{m.group(2)}, {float(m.group(3)) + 16:g}{m.group(4)}",
               svg,
           )
 
-          # Increase SVG viewBox height and height attribute if present so nothing clips at the bottom
           def bump_height(match):
               prefix, val, suffix = match.group(1), float(match.group(2)), match.group(3)
               return f"{prefix}{val + 45:g}{suffix}"
@@ -80,10 +76,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main || true
           if [ -f "github-metrics.svg" ]; then
             git add github-metrics.svg
-            git diff --quiet && git diff --staged --quiet || git commit -m "chore: auto-update github stats svg"
+            if ! git diff --quiet || ! git diff --staged --quiet; then
+              git commit -m "chore: auto-update github stats svg"
+            fi
+            git pull --rebase origin main
             git push
           else
             echo "github-metrics.svg not found in workspace root"
