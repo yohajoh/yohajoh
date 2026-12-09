@@ -56,7 +56,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./github-metrics.svg?v=3" alt="GitHub Metrics" />
+  <img src="./github-metrics.svg" alt="Yohannes Belete GitHub Analytics" width="100%" />
 </p>
 
 ---
